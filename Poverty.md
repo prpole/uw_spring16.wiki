@@ -1,0 +1,23 @@
+# 10/5
+
+* [A Road Map for Eradicating Hunger]
+(http://www.nytimes.com/2015/06/25/business/energy-environment/food-tomorrow-hope-for-eradicating-world-hunger.html) - NYT (Tulsi) The Sustainable Development Goals includes combating hunger. To fight the low rates of undernourishment in Ethiopia, nations like Brazil, Cambodia, Iran, and the Philippines are taking part in the Zero Hunger Challenge, a campaign supported by the UN. Ethiopia’s government is aiding small farmers by improving fertilizer, herbicides, and irrigation use. Despite worldwide improvements in hunger, as of May 795 million people are undernourished. It seems that a big factor in overcoming hunger is having a strong, committed government. For instance, Brazil’s president from 2003-2011 created a program that feeds 43 million Brazilian school children daily.
+
+* [Turkey Seeks EU Backing For Syria No-Fly, Buffer Zones]
+(http://www.nytimes.com/aponline/2015/10/05/world/europe/ap-eu-europe-migrants-turkey.html?_r=0) - NYT (Hy) Turkey is seeking EU Backing For Syria No-Fly, Buffer Zones. Turkey currently hosts 2 million Syrian refugees, a large number of whom go on to escape into Europe. The EU is ready to give financial assistance to Turkey to help curb the number of refugees who enter Europe. Erdogan, president of Turkey, slams the EU for their inhumane response.
+
+# 9/28
+
+* [Online screening tool reveals racial disparities in environmental health hazards](http://news.berkeley.edu/2015/09/17/calenviroscreen-racial-disparity-environmental-hazards/) - Berkeley News (Sakila) A study conducted by UC Berkeley and California Environmental Protection Agency shows that communities with racial differences are most prone to environmental hazards. CalEnviroScreen, an online screening tool use 11 indicators of pollution burden and 6 indicators of population vulnerabilities. To get information regarding the makeup of the population of different communities, they used information collected by the Census. “The findings indicate that people of color — especially African American and Latino Californians — are much more likely than white Californians to be exposed to both environmental and social stressors that impact health”; there is more to environmental and health disparities than just differences in income.
+
+* [Poverty inseparable from environmental sustainability, UN says]
+  (http://national.deseretnews.com/article/6233/poverty-inseparable-from-environmental-sustainability-un-says.html)-
+  (Mohamed) Last week, members of the UN decided to create a new 15-year agenda for fighting poverty since the last agenda expires this year. The last fifteen years policy was successful at cutting the extreme poverty rate in half. This new agenda is completely rewritten instead of merely revised. Much of the agenda is focused on eradication of poverty by dealing with environmental issues that could cause food shortage and more poverty.
+
+# 9/21
+
+* [Conservation and Poverty Reduction](http://conservationmagazine.org/2011/03/conservation-and-poverty/)-Conservation Magazine (Sakila) Although eliminating poverty seems to be part of the goal of creating a sustainable environment, there is correlation between extreme rural poverty and the richest spots of biodiversity. Pearce reconsiders the definition of poverty and our understanding of natural resources. He reviews the few studies done exploring the link between poverty and conservation. 
+
+* [3 Ways Humans Create Poverty](http://therules.org/3-ways-humans-create-poverty/) - The Rules (Blake) People do not only create wealth, but also poverty. It is commonly assumed that wealth is the result of action and poverty is the result of no action, but such a theory ignores circumstance. People being forced off common land, colonialism funneling the world's wealth into a single place, and lopsided trade agreements have all created and sustained poverty. High rates of wealth concentrated in a small class inherently causes billions of others to be poor.
+
+* [How the private sector can make sustainable development a reality](http://www.greenbiz.com/article/how-private-sector-can-make-sustainable-development-reality)- The UN's post-2015 Sustainable Development Goals integrates the private sector as it has never been done so before. The goals target inclusive growth, social equity and environmental protection, in addition to revenue growth resource productivity and risk management "in the hopes of creating a 'revitalized partnership' with the private sector to solve the world's most pressing social problems."
