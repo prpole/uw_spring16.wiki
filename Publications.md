@@ -18,6 +18,9 @@
 * [Grist](http://grist.org) (Alex H.)
 * [Berkeley News](http://news.berkeley.edu/) (Sakila)
 * [The Rules](http://therules.org) (Blake)
+- [The Root](http://www.theroot.com) (Yuan)
+- [The Economic Times](http://economictimes.indiatimes.com) (Simon S.)
+- [Environmental News Network (ENN)](http://www.enn.com) (Simon A.)
 
 # Blogs
 * [State of the Planet - Earth Institute](http://blogs.ei.columbia.edu/) (Phil)
