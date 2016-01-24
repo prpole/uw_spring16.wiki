@@ -1,6 +1,0 @@
-#10/26
-* [Egypt Looking Outward While the Problem Lies Inward ]
-(http://www.dailynewsegypt.com/2015/10/25/4-3tn-to-fund-sustainable-development-globally-egypt-will-participate-salman/) - Daily News Egypt (Mohamed) - Minister of Investment, Salman, is focusing on investing in the $4.3tn needed internationally, but the real solution is in empowering women to be an educated and respected part of the workforce within Egypt.
-
-# 9/14
-* [Sustainable Development: A Case for Education](http://www.environmentmagazine.org/Archives/Back%20Issues/2012/November-December%202012/sustainable-full.html) - Environment Magazine (Sammy) - Allison Anderson and Morgan Strecker's article "Sustainable Development: A Case for Ecucation" in Environment Magazine outlines the major challenges facing the implementation of sustainable development, including poverty and a lack of education. Anderson and Strecker describe the most effective approaches to education about sustainability and provide anecdotal evidence as to the success of these measures. They explain very clearly that education in both developed and developing countries will greatly impact the world's ability to transition into a more sustainable and eco-friendly style of living.
