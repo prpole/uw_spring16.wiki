@@ -16,6 +16,4 @@ gas-carbon-footprint-paris-climate-talks) -Alternative Energy News (Ben) - Exxon
  emitting alternative fuel sources. Exxon claims that a low-carbon future will be very 
 costly to society, contrary to what independent economists believe.
 
-#2/1
-
 * [Universal renewable energy possible in Uganda by 2050 ](http://www.scidev.net/sub-saharan-africa/energy/news/universal-renewable-energy-uganda-2050.html) - SciDevNet (Addy) - According to a report by the Uganda office of the World Wide Fund for Nature (WWF) based on energy policy analysis software, Uganda could attain universal renewable energy by 2050 because of its immense sun, wind, and biomass resources. In order to successfully move away from unclean biomass energy sources, Uganda relies heavily on firm commitments from developed countries to support the Green Climate Fund and the Least Developed Countries Fund. 
