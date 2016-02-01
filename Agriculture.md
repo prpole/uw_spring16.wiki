@@ -5,8 +5,6 @@ BBC News (Simon)
 
 Researchers from the UK and Brazil have published data in the journal _Science_ that indicates that boosting crop yields can be an effective way of both meeting increasing demands for food and protecting biodiversity. The researchers advocate land zoning measures that would reserve some land for agriculture and other land for conservation, which would allow wildlife to become established. 
 
-# 2/1/16 
-
 * [This is how much Land can be Saved by Feeding Food Waste to Pigs ](http://conservationmagazine.org/2016/01/this-is-how-much-land-can-be-saved-by-feeding-food-waste-to-pigs/) University of Washington Conservation - The Source for Environmental Intelligence (Shin) 
 
 Researchers at University of Cambridge have found that by incorporating swill (food waste) into pig feed, as much as 21.5% of land that is currently used for producing soybeans and grain (for pig feed) can be reduced. The European Union banned the incorporation of swill into pig feed in 2002 because it was believed that the incorporation of swill in pig feed led to disease outbreaks; however, in Japan and Korea, where swill is carefully treated and used for pig feed, no disease outbreaks have been found to be caused by swill in pig feed. In places like Brazil where thousands of acres of rainforests are deforested in order to farm soybeans and grain for pig feed, transitioning to the incorporation of swill in pig feed will be environmentally advantageous. 
