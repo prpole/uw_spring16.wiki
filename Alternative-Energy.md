@@ -1,13 +1,4 @@
-# 1/25
 
-- [Japan Closer to Harvesting Solar Energy from
-    Space](http://www.alternative-energy-news.info/japan-solar-energy-from-space/)-
-    Alternative Energy News (Shin) - The Japanese Space Agency (JAXA) has been
-    developing new solar technology that will be able to harness solar energy
-    and transmit the energy from space down to Earth using microwaves. JAXA
-    believes that such technology will solve many environmental and energy
-    issues facing society today.
- 
 # 2/1
 
 * [Tell the truth, ExxonMobil: a low-carbon future is affordable – and necessary](http://www.theguardian.com/business/2016/jan/31/exxon-mobil-climate-change-oil-
@@ -19,3 +10,14 @@ costly to society, contrary to what independent economists believe.
 * [Universal renewable energy possible in Uganda by 2050 ](http://www.scidev.net/sub-saharan-africa/energy/news/universal-renewable-energy-uganda-2050.html) - SciDevNet (Addy) - According to a report by the Uganda office of the World Wide Fund for Nature (WWF) based on energy policy analysis software, Uganda could attain universal renewable energy by 2050 because of its immense sun, wind, and biomass resources. In order to successfully move away from unclean biomass energy sources, Uganda relies heavily on firm commitments from developed countries to support the Green Climate Fund and the Least Developed Countries Fund. 
 
 * [Japan begins work on "World's Largest Floating Solar Farm](http://www.theguardian.com/environment/2016/jan/27/japan-begins-work-on-worlds-largest-floating-solar-farm)- Alternative Energy News (Aileen) - Japan's electronics multinational Kyocera is creating the largest floating solar farm on a reservoir in Japan’s Chiba prefecture. It is supposed to supply 5,000 households with energy by 2018. 
+
+# 1/25
+
+- [Japan Closer to Harvesting Solar Energy from
+    Space](http://www.alternative-energy-news.info/japan-solar-energy-from-space/)-
+    Alternative Energy News (Shin) - The Japanese Space Agency (JAXA) has been
+    developing new solar technology that will be able to harness solar energy
+    and transmit the energy from space down to Earth using microwaves. JAXA
+    believes that such technology will solve many environmental and energy
+    issues facing society today.
+ 
