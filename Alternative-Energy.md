@@ -1,8 +1,7 @@
 
 # 2/1
 
-* [Tell the truth, ExxonMobil: a low-carbon future is affordable – and necessary](http://www.theguardian.com/business/2016/jan/31/exxon-mobil-climate-change-oil-
-gas-carbon-footprint-paris-climate-talks) -Alternative Energy News (Ben) - Exxon Mobil
+* [Tell the truth, ExxonMobil: a low-carbon future is affordable – and necessary](http://www.theguardian.com/business/2016/jan/31/exxon-mobil-climate-change-oil-gas-carbon-footprint-paris-climate-talks) -Alternative Energy News (Ben) - Exxon Mobil
  is misrepresenting the impacts of climate change and discouraging investment in low-carbon
  emitting alternative fuel sources. Exxon claims that a low-carbon future will be very 
 costly to society, contrary to what independent economists believe.
