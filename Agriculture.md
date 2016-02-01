@@ -1,3 +1,10 @@
+# 2/1/16
+
+* [Boosting food crop yields 'can protect biodiversity'](http://www.bbc.com/news/science-environment-35427741)
+BBC News (Simon)
+
+Researchers from the UK and Brazil have published data in the journal _Science_ that indicates that boosting crop yields can be an effective way of both meeting increasing demands for food and protecting biodiversity. The researchers advocate land zoning measures that would reserve some land for agriculture and other land for conservation, which would allow wildlife to become established. 
+
 # 2/1/16 
 
 * [This is how much Land can be Saved by Feeding Food Waste to Pigs ](http://conservationmagazine.org/2016/01/this-is-how-much-land-can-be-saved-by-feeding-food-waste-to-pigs/) University of Washington Conservation - The Source for Environmental Intelligence (Shin) 
