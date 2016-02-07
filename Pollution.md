@@ -15,3 +15,6 @@
         long term effects (education, universal preschool & nutrition access).
         There is also speculation that the Legionnaire's outbreak could be a
         result of the Flint water switch. 
+# 2/08
+
+ - [Toxic Footprint of Syria's War](http://www.insightonconflict.org/2014/07/toxic-footprint-syrias-war/) - Insight on Conflict (Simon) - The civil war in Syria is having drastic effects on the health and pollution levels in Syria. This issue has many causes including the weapons used, the facilities targeted/looting, and the untrained staff creating weapons and operating refineries. 
