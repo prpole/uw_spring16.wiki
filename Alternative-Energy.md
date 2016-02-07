@@ -1,3 +1,6 @@
+# 2/8
+
+* [Morocco Just Switched On The World's Largest Solar Plant](http://www.iflscience.com/environment/morocco-switches-worlds-largest-solar-plant)By Josh Davis on IFLScience (ari). Morocco built a solar plant in order to boast the amount of energy that comes from renewables. Their goal is 44% of all energy consumption will come from solar, hydro, etc. The energy (150 MW)that comes from this plant will power the nearby cities.
 
 # 2/1
 
