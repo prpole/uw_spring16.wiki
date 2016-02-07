@@ -2,6 +2,8 @@
 
 * [Spruce Cones Could Scrub Carbon Emissions as Effectively as Costly Chemicals ](http://conservationmagazine.org/2016/02/how-spruce-cones-scrub-carbon-emissions/) - Conservation: The Source for Environmental Intelligence (Shin) - A research team of chemists at the University College London have discovered that spruce cones are equally as effective as "state-of-the-art engineered sorbents called metal-organic frameworks" when it comes to reducing carbon dioxide emissions from vehicles. 
 
+* [Rainforest regrowth boosts carbon capture, study shows](http://www.bbc.com/news/science-environment-35492273) BBC News (Simon) - An international team of researchers have published a study claiming that newly grown rainforests can absorb up to 11 times as much carbon from the atmosphere than existing rainforests. This finding can influence the viability of incorporating mass forest growth as a tool to alleviate climate change. 
+
 # 2/1
 
 * [2015 Was Hottest Year in Historical Record, Scientists Say](http://www.nytimes.com/2016/01/21/science/earth/2015-hottest-year-global-warming.html?ref=earth&_r=0) - NY Times (Phil) - Summary: climate change is bad.
