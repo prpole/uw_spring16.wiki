@@ -1,0 +1,2 @@
+### 2/7
+[This Talking Bird Is Disappearing From the Wild](http://news.nationalgeographic.com/2016/02/160205-african-grey-parrots-wildlife-trafficking-ghana-extinction/) Summary: The African Grey Parrot has almost disappeared from the wild due to humans taking them as pets. The sad reality of economic self-interest: “It’s cheaper for aviculturists to purchase wild caught birds and breed from them rather than from their own stock, because captive birds may take several years before they reach maturity,” 
