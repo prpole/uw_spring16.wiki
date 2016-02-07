@@ -1,3 +1,11 @@
+# 2/7/16
+
+* [Are humans driving evolution in animals?](http://www.bbc.com/news/science-environment-35462335) (Ben)
+
+When humans fish and hunt in a super predator manner, we are changing the environment on a large scale. Urbanization leads to selective species that are able to tolerate new environments, and on a global scale we are causing climate change that imposes further selection pressures. Evidence suggests activities such as commercial fishing, angling and hunting, along with the use of pesticides and antibiotics, are leading to dramatic evolutionary changes.
+   
+
+
 # 2/1/16
 
 * [Boosting food crop yields 'can protect biodiversity'](http://www.bbc.com/news/science-environment-35427741)
