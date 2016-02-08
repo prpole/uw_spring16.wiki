@@ -2,6 +2,7 @@
 
 * [Morocco Just Switched On The World's Largest Solar Plant](http://www.iflscience.com/environment/morocco-switches-worlds-largest-solar-plant)By Josh Davis on IFLScience (ari). Morocco built a solar plant in order to boast the amount of energy that comes from renewables. Their goal is 44% of all energy consumption will come from solar, hydro, etc. The energy (150 MW)that comes from this plant will power the nearby cities.
 
+* [Abu Dhabi Funds More Clean Energy Projects in Developing Countries](http://www.triplepundit.com/2016/01/abu-dhabi-funds-more-clean-energy-projects-in-developing-countries/) - Triple Pundit (Addy) - Abu Dhabi's extreme wealth from oil reserves has allowed the country to fund several high global-impact foreign assistance programs including in renewable energy. The current largest project is in Antigua where wind and solar installations will help to desalinate water. 
 # 2/1
 
 * [Tell the truth, ExxonMobil: a low-carbon future is affordable – and necessary](http://www.theguardian.com/business/2016/jan/31/exxon-mobil-climate-change-oil-gas-carbon-footprint-paris-climate-talks) -Alternative Energy News (Ben) - Exxon Mobil
