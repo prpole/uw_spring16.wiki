@@ -1,3 +1,9 @@
+# 2/8
+
+* [California Drought: Global Warming Is Making Longer Droughts A Normality]
+(http://www.inquisitr.com/2774789/california-drought-global-warming-is-making-longer-droughts-a-normality/)
+-Inquisitr (Justin)- While droughts are not an abnormal occurrence in the Southwest, they are becoming more common and more severe because of the effects of climate change. California has faced the worst drought in 400 years and relief has just come because of El Niño. However, droughts may be the new normal in the coming years. 
+
 # 2/8 
 
 * [Pentagon Orders Military Commanders to Prioritize Climate Change in All Military Actions](http://www.washingtontimes.com/news/2016/feb/7/pentagon-orders-commanders-to-prioritize-climate-c/?page=all#pagebreak)- Washington Times (Maria)- In response to the large body of evidence to support climate change the Pentagon has begun implementing internal changes to address what Obama calls our "largest threat to national security". The Pentagon incorporated climate change initiatives into virtually every level of their organization. There is critique that they are going too overboard attempting to have climate change initiatives with projects that are too short term. 
