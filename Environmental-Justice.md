@@ -1,3 +1,8 @@
+# 2/14
+
+- [Black Lives Matter Brought Environmental Racism of Flint into the Spotlight, and Helped Expose How CEO Politicians Are Failing Us] (http://www.alternet.org/water/black-lives-matter-brought-environmental-racism-flint-spotlight-and-helped-expose-failures-ceo) - Alternet (Yuan) - Reminding of the Leopold essay, this article discusses the ways environmental decisions become economic decisions in a racial-capitalist system, and highlights the way Black Lives Matter has stood up for working-class Black communities facing the brunt of systemic environmental violence.
+
+
 # 2/7
 
 - [A Path to Environmentalism] (http://www.blackgirldangerous.org/2014/04/path-environmentalism/) - Black Girl Dangerous (Yuan) - This article reminds me of Jamaica Kincaid's essay, and discusses the ways that people of color (especially queer people of color) are disproportionately affected by environmental damage/violence. The author discusses how communities of color are attacked by corporations who exploit their environments, and have been deprived of the legal, financial, and social capital to defend themselves. She links the place to the people who live there, discussion how protecting themselves must also be protecting the environment, and vice-versa.
