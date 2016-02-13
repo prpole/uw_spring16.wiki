@@ -1,6 +1,6 @@
 # 2/15
 
-* [Concerns raised over number of children not engaging with nature (http://www.theguardian.com/environment/2016/feb/10/concerns-raised-over-amount-of-children-not-engaging-with-nature) - The Gaurdian (Simon A.) - A study was recently released showing that few children in England have regular access to wild spaces and nature. Among those who do, they are primarily Caucasian with even fewer black or Latino children spending time in natural environments on a regular basis. The article also lists several ideas for getting children into nature.
+* [Concerns raised over number of children not engaging with nature] http://www.theguardian.com/environment/2016/feb/10/concerns-raised-over-amount-of-children-not-engaging-with-nature) - The Gaurdian (Simon A.) - A study was recently released showing that few children in England have regular access to wild spaces and nature. Among those who do, they are primarily Caucasian with even fewer black or Latino children spending time in natural environments on a regular basis. The article also lists several ideas for getting children into nature.
 
 # 2/8
 
