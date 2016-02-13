@@ -1,3 +1,11 @@
+# 2/15
+
+* [366 of China's Cities Don't Have Safe Air: Greenpeace](http://www.nbcnews.com/news/china/366-china-s-cities-don-t-have-safe-air-greenpeace-n500261) - NBC News (Shin) - 366 of China's cities - which actually corresponds to _all _of China's cities - fail to meet the World Health Organization's (WHO's) air quality standard. Years of China's "growth-at-all-costs economic development" is discerned as the cause for such excessive air pollution. Researchers have determined that China's air pollution causes between 1.4-1.6 premature deaths every year. ____
+
+# 2/08
+
+- [Toxic Footprint of Syria's War](http://www.insightonconflict.org/2014/07/toxic-footprint-syrias-war/) - Insight on Conflict (Simon) - The civil war in Syria is having drastic effects on the health and pollution levels in Syria. This issue has many causes including the weapons used, the facilities targeted/looting, and the untrained staff creating weapons and operating refineries. 
+
 # 1/25
 
 - [Brazil's Toxic Sludge](http://nyti.ms/1Pa2qXN) - New York Times (Maria) -
@@ -15,6 +23,3 @@
         long term effects (education, universal preschool & nutrition access).
         There is also speculation that the Legionnaire's outbreak could be a
         result of the Flint water switch. 
-# 2/08
-
-- [Toxic Footprint of Syria's War](http://www.insightonconflict.org/2014/07/toxic-footprint-syrias-war/) - Insight on Conflict (Simon) - The civil war in Syria is having drastic effects on the health and pollution levels in Syria. This issue has many causes including the weapons used, the facilities targeted/looting, and the untrained staff creating weapons and operating refineries. 
