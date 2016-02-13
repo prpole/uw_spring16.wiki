@@ -1,3 +1,7 @@
+# 2/15
+
+* [Concerns raised over number of children not engaging with nature (http://www.theguardian.com/environment/2016/feb/10/concerns-raised-over-amount-of-children-not-engaging-with-nature) - The Gaurdian (Simon A.) - A study was recently released showing that few children in England have regular access to wild spaces and nature. Among those who do, they are primarily Caucasian with even fewer black or Latino children spending time in natural environments on a regular basis. The article also lists several ideas for getting children into nature.
+
 # 2/8
 
 * [Management de l’environnement, une filière florissante] (http://www.lemonde.fr/campus/article/2016/02/05/management-de-l-environnement-une-filiere-florissante_4860239_4401467.html) - La Monde (Cam) - In response to recent global and European regulations, businesses and communities are beginning to see the importance of environmental concerns. As such, large companies are looking to hire employees with educations in sustainable development. The French education system is responding accordingly: Eiffage, one of France's largest construction companies, has helped to create and fund a master's in Bioterre (biodiversity, land and environment) at Université Paris-Sorbonne; École des Mines d'Albi-Carmaux will offer a master's in BiWem (biomass and waste for energy and materials); Université de Technologie de Troyes and Université de Sherbrooke (Quebec) offer a dual degree in IMEDD (engineering, environmental management and sustainable development).
