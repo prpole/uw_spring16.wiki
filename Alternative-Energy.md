@@ -1,6 +1,6 @@
 # 2/15
 
-* [The latest innovation in renewable energy is an army of huge, sunken turbines in Scotland’s wild seas](http://qz.com/614345/the-latest-innovation-in-renewable-energy-is-an-army-of-huge-sunken-turbines-in-scotlands-wild-seas/) By Cassie Werber on Quartz.com. Scotland is pursuing renewable energy that comes from the sea. They are placing 250 turbines that will produce 400 Megawatts of power. This new type of energy will fuel the economy by creating new jobs and have cheaper energy prices for consumers. Scotland wants almost half of its energy to come from renewables in the next 20 years. 
+* [The latest innovation in renewable energy is an army of huge, sunken turbines in Scotland’s wild seas](http://qz.com/614345/the-latest-innovation-in-renewable-energy-is-an-army-of-huge-sunken-turbines-in-scotlands-wild-seas/) By Cassie Werber on Quartz.com.(Ari) Scotland is pursuing renewable energy that comes from the sea. They are placing 250 turbines that will produce 400 Megawatts of power. This new type of energy will fuel the economy by creating new jobs and have cheaper energy prices for consumers. Scotland wants almost half of its energy to come from renewables in the next 20 years. 
 
 # 2/8
 
