@@ -1,3 +1,7 @@
+# 2/15
+
+* [The latest innovation in renewable energy is an army of huge, sunken turbines in Scotland’s wild seas](http://qz.com/614345/the-latest-innovation-in-renewable-energy-is-an-army-of-huge-sunken-turbines-in-scotlands-wild-seas/) By Cassie Werber on Quartz.com. Scotland is pursuing renewable energy that comes from the sea. They are placing 250 turbines that will produce 400 Megawatts of power. This new type of energy will fuel the economy by creating new jobs and have cheaper energy prices for consumers. Scotland wants almost half of its energy to come from renewables in the next 20 years. 
+
 # 2/8
 
 * [Morocco Just Switched On The World's Largest Solar Plant](http://www.iflscience.com/environment/morocco-switches-worlds-largest-solar-plant)By Josh Davis on IFLScience (ari). Morocco built a solar plant in order to boast the amount of energy that comes from renewables. Their goal is 44% of all energy consumption will come from solar, hydro, etc. The energy (150 MW)that comes from this plant will power the nearby cities.
