@@ -1,3 +1,9 @@
+#2/15
+
+* [Sea-level rise 'could last twice as long as human history']
+(http://www.theguardian.com/environment/2016/feb/08/sea-level-rise-could-last-twice-as-long-as-human-history)
+- The warming affects of climate change will likely last thousands of years which will result in the rise of sea levels. This will most likely cause a massive migration of people from costal cities to inland areas.
+
 # 2/14
 
 * [Window to reduce carbon emissions is small, scientists say](https://www.sciencedaily.com/releases/2016/02/160211143109.htm)
