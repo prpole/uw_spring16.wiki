@@ -4,6 +4,10 @@
 
 Half of Australia's koalas have chlamydia, which is often lethal for them. Over the last 20 years, the koala population across the country has dropped by about 40%. There is now talk of a strategic cull to prevent the disease from spreading any further.
 
+* [Can the Hookpod Save 300,000 Seabirds a Year?] (http://www.envirotech-online.com/news/environmental-laboratory/7/breaking_news/can_the_hookpod_save_300000_seabirds_a_year/37730/) Environmental Technology
+
+There is an issue with hooks being mistaken as bait by seabirds causing accidental deaths of an estimated 300,000 specimens per annum. So, a British company has come up with an innovative way to prevent birds from getting hooked -- the Hookpod.
+
 ### 2/7
 [This Talking Bird Is Disappearing From the Wild](http://news.nationalgeographic.com/2016/02/160205-african-grey-parrots-wildlife-trafficking-ghana-extinction/) Summary: The African Grey Parrot has almost disappeared from the wild due to humans taking them as pets. The sad reality of economic self-interest: “It’s cheaper for aviculturists to purchase wild caught birds and breed from them rather than from their own stock, because captive birds may take several years before they reach maturity,” 
 
