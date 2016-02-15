@@ -1,6 +1,6 @@
 #2/15
 
-* [Big Data from AIS Could Help Wildlife](http://www.maritime-executive.com/article/big-data-from-ais-could-help-wildlife) - The Maritime Executive (Addy) - Automatic Identification System (AIS) works by continuously transmitting messages with info about vessel identification, position, heading, etc to networks of receivers that track this info, which can be utilized to reduce the impacts of maritime traffic on marine environment and wildlife. For example, speeds and vessel routes can be altered to benefit conservation efforts. Some ways to improve on existing systems include standardizing data processing and creating data archives. 
+* [Big Data from AIS Could Help Wildlife](http://www.maritime-executive.com/article/big-data-from-ais-could-help-wildlife) - The Maritime Executive (Addy) - Automatic Identification System (AIS) works by continuously transmitting messages with information about vessel identification, position, heading, etc to networks of receivers that track this data, which can be utilized to reduce the impacts of maritime traffic on marine environment and wildlife. For example, speeds and vessel routes can be altered to benefit conservation efforts. Some ways to improve on existing systems include standardizing data processing and creating data archives. 
 
 #2/1
 
