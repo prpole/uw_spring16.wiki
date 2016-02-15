@@ -1,3 +1,8 @@
+# 2/14
+
+* [Window to reduce carbon emissions is small, scientists say](https://www.sciencedaily.com/releases/2016/02/160211143109.htm)
+- Science Daily/Oregon State University (Ben) - At the rate humans are emitting carbon into the atmosphere, Earth may suffer irreparable damage that could last tens of thousands of years, according to a new analysis published this week.
+
 # 2/8
 
 * [California Drought: Global Warming Is Making Longer Droughts A Normality]
