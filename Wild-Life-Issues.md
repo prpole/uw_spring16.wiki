@@ -8,7 +8,7 @@ Half of Australia's koalas have chlamydia, which is often lethal for them. Over 
 
 There is an issue with hooks being mistaken as bait by seabirds causing accidental deaths of an estimated 300,000 specimens per annum. So, a British company has come up with an innovative way to prevent birds from getting hooked -- the Hookpod.
 
-* [Big Cats Initiative](http://animals.nationalgeographic.com/animals/big-cats-initiative/)
+* [Big Cats Initiative](http://animals.nationalgeographic.com/animals/big-cats-initiative/) Nat Geo (Alan)
 
 The big cats are endangered. Human impact is causing damage to the wildlife communities.
 
