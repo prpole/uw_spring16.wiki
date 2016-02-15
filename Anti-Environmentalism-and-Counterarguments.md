@@ -1,4 +1,4 @@
-#2/9
+#2/8
 - [ EPA Ploughs Ahead With $9.6 Billion Mercury Rule, Despite Supreme Court's Concerns] (http://www.forbes.com/sites/susandudley/2016/01/14/epas-mercury-ruling-response-flouts-supreme-court-and-harms-public-health/#4fa57e9e4e49)
      - Forbes (Zoe) - This article talks about the adverse effects of EPA regulations that affect public health        
 in an attempt to save it. It brings in an argue of the balance between economic regulations and whether their pros outweigh their cons. 
