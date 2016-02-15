@@ -1,3 +1,9 @@
+# 2/15
+
+* [Why we might need to kill Australia's koalas] (http://www.bbc.com/earth/story/20160211-half-of-australias-koalas-now-have-chlamydia) BBC News (Cam)
+
+Half of Australia's koalas have chlamydia, which is often lethal for them. Over the last 20 years, the koala population across the country has dropped by about 40%. There is now talk of a strategic cull to prevent the disease from spreading any further.
+
 ### 2/7
 [This Talking Bird Is Disappearing From the Wild](http://news.nationalgeographic.com/2016/02/160205-african-grey-parrots-wildlife-trafficking-ghana-extinction/) Summary: The African Grey Parrot has almost disappeared from the wild due to humans taking them as pets. The sad reality of economic self-interest: “It’s cheaper for aviculturists to purchase wild caught birds and breed from them rather than from their own stock, because captive birds may take several years before they reach maturity,” 
 
