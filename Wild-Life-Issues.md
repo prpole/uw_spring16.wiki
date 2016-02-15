@@ -8,8 +8,13 @@ Half of Australia's koalas have chlamydia, which is often lethal for them. Over 
 
 There is an issue with hooks being mistaken as bait by seabirds causing accidental deaths of an estimated 300,000 specimens per annum. So, a British company has come up with an innovative way to prevent birds from getting hooked -- the Hookpod.
 
+* [Big Cats Initiative](http://animals.nationalgeographic.com/animals/big-cats-initiative/)
+
+The big cats are endangered. Human impact is causing damage to the wildlife communities.
+
+
 ### 2/7
 [This Talking Bird Is Disappearing From the Wild](http://news.nationalgeographic.com/2016/02/160205-african-grey-parrots-wildlife-trafficking-ghana-extinction/) Summary: The African Grey Parrot has almost disappeared from the wild due to humans taking them as pets. The sad reality of economic self-interest: “It’s cheaper for aviculturists to purchase wild caught birds and breed from them rather than from their own stock, because captive birds may take several years before they reach maturity,” 
 
 
-[A Hint of Danger in the Forest](http://www.nytimes.com/2016/02/07/magazine/a-hint-of-danger-in-the-forest.html?ref=earth) Summary: This article is about the author's experience while encountering a wild boar in British woods. While seeing this boar, she reconsidered the idea of being a "dominant" human being when facing imminent danger, and how physical contact establishes a moral connection with animals. (Tara)
+[A Hint of Danger in the Forest](http://www.nytimes.com/2016/02/07/magazine/a-hint-of-danger-in-the-forest.html?ref=earth) Summary: This article is about the author's experience while encountering a wild boar in British woods. While seeing this boar, she reconsidered the idea of being a "dominant" human being when facing imminent danger, and how physical contact establishes a moral connection with animals. (Tar
