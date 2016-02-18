@@ -1,0 +1,2 @@
+# 2/22
+* [What Makes People Who Really Care About Climate Change Different?](http://www.theatlantic.com/politics/archive/2015/12/the-small-minority-of-americans-who-worry-about-climate-change/418992/) (The Atlantic) Maria - This article broke down demographics in relation to people's beliefs on climate change and its urgency in nation affairs. They did an excellent job with graphics to clearly make their point that for a majority of citizens climate change is not the most important issue, and that as expected partisan lines are where the disconnect runs deeply. 
