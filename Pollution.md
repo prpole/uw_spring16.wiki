@@ -1,3 +1,7 @@
+# 2/21
+
+[Peru declares water quality emergency in oil spill-hit Amazon districts] (http://latino.foxnews.com/latino/news/2016/02/18/peru-declares-water-quality-emergency-in-oil-spill-hit-amazon-districts/) - Latino Fox News (Yuan) - A recent oil spill in Peru has poured oil into the waterways of the local Amazon, and is threatening to contaminate cacao trees downriver. About 8,000 people live in the local area, predominantly indigenous people. Thinking about the way these accidents center around communities of color in foreign places, when the money/resources are flowing towards the US.
+
 # 2/15
 
 * [366 of China's Cities Don't Have Safe Air: Greenpeace](http://www.nbcnews.com/news/china/366-china-s-cities-don-t-have-safe-air-greenpeace-n500261) - NBC News (Shin) - 366 of China's cities - which actually corresponds to all of China's cities - fail to meet the World Health Organization's (WHO's) air quality standard. Years of China's "growth-at-all-costs economic development" is discerned as the cause for such excessive air pollution. Researchers have determined that China's air pollution causes between 1.4-1.6 premature deaths every year. 
