@@ -1,3 +1,7 @@
+# 2/22/16
+
+[General Mills Warns Climate Change Will Lead To Global Food Shortages](http://www.huffingtonpost.com/entry/general-mills-warns-climate-change-will-lead-to-global-food-shortages_us_55e45e5ce4b0c818f6186305) - Huffington Post (Shin) - General Mills - one of the largest food suppliers in the country - plans to reduce its greenhouse emissions by 28% over the next decade and is urging other companies to implement similar plans. One of the impacts of climate change that directly affects agriculture is the decrease in the plant-pollinating insect population, which is making it more difficult to grow crops. 
+
 # 2/8/16
 
 * [Are humans driving evolution in animals?](http://www.bbc.com/news/science-environment-35462335) BBC News (Ben)
