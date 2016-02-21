@@ -1,6 +1,8 @@
-# 2/21
+# 2/22
 
-[Peru declares water quality emergency in oil spill-hit Amazon districts] (http://latino.foxnews.com/latino/news/2016/02/18/peru-declares-water-quality-emergency-in-oil-spill-hit-amazon-districts/) - Latino Fox News (Yuan) - A recent oil spill in Peru has poured oil into the waterways of the local Amazon, and is threatening to contaminate cacao trees downriver. About 8,000 people live in the local area, predominantly indigenous people. Thinking about the way these accidents center around communities of color in foreign places, when the money/resources are flowing towards the US.
+* [Flint water crisis: EPA concerned with 'inadequate' state and city response](http://www.theguardian.com/us-news/2016/feb/20/flint-water-crisis-epa-inadequate-response) - The Guardian (Ben) - Flint, Michigan is experiencing a sever water crisis, however this problem is only exacerbated by the lack of qualified personnel able to ensure healthy water to residents. 
+
+* [Peru declares water quality emergency in oil spill-hit Amazon districts] (http://latino.foxnews.com/latino/news/2016/02/18/peru-declares-water-quality-emergency-in-oil-spill-hit-amazon-districts/) - Latino Fox News (Yuan) - A recent oil spill in Peru has poured oil into the waterways of the local Amazon, and is threatening to contaminate cacao trees downriver. About 8,000 people live in the local area, predominantly indigenous people. Thinking about the way these accidents center around communities of color in foreign places, when the money/resources are flowing towards the US.
 
 # 2/15
 
