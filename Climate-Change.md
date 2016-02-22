@@ -1,3 +1,7 @@
+#2/22
+
+* [Will snow become a thing of the past as the climate warms?] (http://www.bbc.com/earth/story/20160127-will-snow-become-a-thing-of-the-past-as-the-climate-warms) - BBC (Cam) - Extreme snow will actually become more likely as the Earth warms, because it requires a lot of atmospheric moisture, which builds up in pockets of warm air. However, total snowfall will decrease.
+
 #2/15
 
 * [Sea-level rise 'could last twice as long as human history']
