@@ -1,3 +1,6 @@
+#2/22
+
+* [Cyber-Archaeology, big data and the race to save threatened cultural heritage sites] (http://phys.org/news/2016-02-cyber-archaeology-big-threatened-cultural-heritage.html) - Phys Org (Aileen) - Thomas Levy's team captures high definition digital photographs of the Royal Tombs at Petra, Jordan, using helium balloon system. 
 #2/15
 
 * [Big Data from AIS Could Help Wildlife](http://www.maritime-executive.com/article/big-data-from-ais-could-help-wildlife) - The Maritime Executive (Addy) - Automatic Identification System (AIS) works by continuously transmitting messages with information about vessel identification, position, heading, etc to networks of receivers that track this data, which can be utilized to reduce the impacts of maritime traffic on marine environment and wildlife. For example, speeds and vessel routes can be altered to benefit conservation efforts. Some ways to improve on existing systems include standardizing data processing and creating data archives. 
