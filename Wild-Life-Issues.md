@@ -2,6 +2,8 @@
 
 * [Palau vs. the Poachers] (http://www.nytimes.com/2016/02/21/magazine/palau-vs-the-poachers.html?ref=earth)-The New York Times Magazine (Simon A.) The small island country of Palau is working to face the major problem of poaching on their vast oceans. They recently started collaborating with several world conservation organizations to use technology to better manage their small police force. These new tactics are improving the efficiency of Palau's enforcement techniques but the bigger issue is legal over-fishing.  
 
+* [The Dark Side of Trendy Animal Photos](http://news.nationalgeographic.com/2016/02/160222-exotic-pets-wildlife-pets-nature-animals/) - Black market videos and photos are supporting the markets that eventually lead the cute and furry animals to their graves. Animals in captivity by incompetent owners are suffering and also social media to take photos of them are endangering their lives greatly. (Alan) 
+
 
 # 2/15
 
