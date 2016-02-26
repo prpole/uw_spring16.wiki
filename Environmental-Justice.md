@@ -1,3 +1,7 @@
+# 2/28
+
+- [Haiti: A Creditor, Not a Debtor] (http://www.thenation.com/article/haiti-creditor-not-debtor/) - The Nation (Yuan) - This article by Naomi Klein discusses the way slavery, unjustly imposed-debt, climate change, and reparations are linked in the case of Haiti.
+
 # 2/14
 
 - [Black Lives Matter Brought Environmental Racism of Flint into the Spotlight, and Helped Expose How CEO Politicians Are Failing Us] (http://www.alternet.org/water/black-lives-matter-brought-environmental-racism-flint-spotlight-and-helped-expose-failures-ceo) - Alternet (Yuan) - Reminding of the Leopold essay, this article discusses the ways environmental decisions become economic decisions in a racial-capitalist system, and highlights the way Black Lives Matter has stood up for working-class Black communities facing the brunt of systemic environmental violence.
