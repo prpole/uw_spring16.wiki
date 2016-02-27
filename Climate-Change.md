@@ -1,5 +1,5 @@
 #3/1
-[2016 already on track to be the hottest year on record] (http://www.japantimes.co.jp/news/2016/02/19/world/science-health-world/2016-already-track-hottest-year-record/#.VtIqYscldsM)-Japan Times (Justin)- Global warming continues to affect the world's climate by increasing average global temperatures every year. Most of the warming is happening in the Arctic, which is melting ice caps and raising global sea levels.
+* [2016 already on track to be the hottest year on record] (http://www.japantimes.co.jp/news/2016/02/19/world/science-health-world/2016-already-track-hottest-year-record/#.VtIqYscldsM)-Japan Times (Justin)- Global warming continues to affect the world's climate by increasing average global temperatures every year. Most of the warming is happening in the Arctic, which is melting ice caps and raising global sea levels.
 
 #2/22
 
