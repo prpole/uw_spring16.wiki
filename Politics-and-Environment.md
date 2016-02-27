@@ -2,6 +2,8 @@
 
 * [Alberta And Canada Invest $40 Million To Create Green Jobs, Help Business Advance Clean Technology, Reduce GHG Emissions](http://www.newtechmagazine.com/index.php/new-energy/12867-alberta-and-canada-invest-40-million-to-create-green-jobs-help-business-advance-clean-technology-reduce-ghg-emissions)by newtechmagazine.com (Ari). Canada is promoting businesses who desire to make an physical impact in Alberta. They are giving companies up to 10 million dollars for creating green businesses. The government is playing a big role in the future of green companies by funding them with tax payer money.
 
+* [Republican hopefuls reap $62m in support from donors with fossil fuel ties](http://www.theguardian.com/us-news/2015/aug/12/republican-candidates-fossil-fuels-donors-super-pacs) The Atlantic (Maria). This article just reviews the level in which the Republican campaigns are financially supported by people with connections to the fossil fuel industries. The candidates doubtful views on global warming are also covered to show the correlation of the financial support and their political views. 
+
 # 2/22
 * [What Makes People Who Really Care About Climate Change Different?](http://www.theatlantic.com/politics/archive/2015/12/the-small-minority-of-americans-who-worry-about-climate-change/418992/) (The Atlantic) Maria - This article broke down demographics in relation to people's beliefs on climate change and its urgency in nation affairs. They did an excellent job with graphics to clearly make their point that for a majority of citizens climate change is not the most important issue, and that as expected partisan lines are where the disconnect runs deeply. 
 
