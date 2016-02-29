@@ -1,0 +1,3 @@
+# 2/28
+
+* [In Zika Epidemic, a Warning on Climate Change](http://www.nytimes.com/2016/02/21/world/americas/in-zika-epidemic-a-warning-on-climate-change.html?rref=collection%2Fsectioncollection%2Fearth&action=click&contentCollection=earth&region=rank&module=package&version=highlights&contentPlacement=2&pgtype=sectionfront) The article talks about how epidemics like Zika could become more common in the future because climate change nurtures the virus-carrying mosquitos. (Tara)
