@@ -1,5 +1,7 @@
 # 2/29
-* [Modern vs. anti-modern environmentalism](http://www.torontosun.com/2016/02/19/modern-vs-anti-modern-environmentalism) -The Toronto Sun (Ben)
+* [Modern vs. anti-modern environmentalism](http://www.torontosun.com/2016/02/19/modern-vs-anti-modern-environmentalism) -The Toronto Sun (Ben) Modern environmentalists don’t demonstrate, file petitions, agitate, or demand special status from governments. They quietly go about making life better for all of us.
+Versus
+Anti-modern environmentalists, which, on the other hand, think that modern life itself is the problem. They yearn for a post-industrial utopia where humans and that Mother Nature will walk hand-in-hand to some mythical perfect world.
 
 - [Haiti: A Creditor, Not a Debtor] (http://www.thenation.com/article/haiti-creditor-not-debtor/) - The Nation (Yuan) - This article by Naomi Klein discusses the way slavery, unjustly imposed-debt, climate change, and reparations are linked in the case of Haiti.
 
