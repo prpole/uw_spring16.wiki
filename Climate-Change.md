@@ -1,7 +1,9 @@
-#3/1
+#2/29
 * [2016 already on track to be the hottest year on record] (http://www.japantimes.co.jp/news/2016/02/19/world/science-health-world/2016-already-track-hottest-year-record/#.VtIqYscldsM)-Japan Times (Justin)- Global warming continues to affect the world's climate by increasing average global temperatures every year. Most of the warming is happening in the Arctic, which is melting ice caps and raising global sea levels.
 
-* [COP 21: Five ways climate change could affect Africa](http://www.bbc.com/news/world-africa-35054300) - BBC News (Shin) - A two degree Celsius increase in Global temperatures will adversely affect Africa by causing food and water shortages (thus exasperating malnutrition) and by spreading malaria to higher-elevation regions such as Ethiopia and Kenya. 
+* [COP 21: Five ways climate change could affect Africa](http://www.bbc.com/news/world-africa-35054300) - BBC News (Shin) - A two degree Celsius increase in Global temperatures will adversely affect Africa by causing food and water shortages (thus exasperating malnutrition) and by spreading malaria to higher-elevation regions such as Ethiopia and Kenya.
+
+* [Mixed reactions to Oscar winner Leonardo DiCaprio's climate change speech] - Fox News (Cam) - Leonardo DiCaprio, well known for his environmental activism, dedicated a large part of his much-anticipated Oscar acceptance speech to addressing climate change. The award show's viewership is huge, and so DiCaprio's use of his influential platform to spread awareness of a pertinent issue can only be positive.
 
 #2/22
 
