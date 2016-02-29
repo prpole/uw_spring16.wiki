@@ -1,3 +1,7 @@
+## **2/29**
+
+[Iceland Will Stop Hunting Fin Whales...for Now](http://news.nationalgeographic.com/2016/02/160225-Iceland-commercial-whaling-fin-whale/) Iceland, who typically provides whale meat for Japan, will not hunt whales this year because of Japan's regulatory standards for the meat that are difficult to meet.
+
 ## **1/31**
 
 [Billionaire Conservationist's Yacht Damages Coral Reef]( http://news.nationalgeographic.com/2016/01/160129-paul-allen-yacht-tatoosh-damages-cayman-coral-reef/)
