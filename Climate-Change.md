@@ -1,6 +1,8 @@
 #3/1
 * [2016 already on track to be the hottest year on record] (http://www.japantimes.co.jp/news/2016/02/19/world/science-health-world/2016-already-track-hottest-year-record/#.VtIqYscldsM)-Japan Times (Justin)- Global warming continues to affect the world's climate by increasing average global temperatures every year. Most of the warming is happening in the Arctic, which is melting ice caps and raising global sea levels.
 
+* [COP 21: Five ways climate change could affect Africa](http://www.bbc.com/news/world-africa-35054300) - BBC News (Shin) - A two degree Celsius increase in Global temperatures will adversely affect Africa by causing food and water shortages (thus exasperating malnutrition) and by spreading malaria to higher-elevation regions such as Ethiopia and Kenya. 
+
 #2/22
 
 * [Will snow become a thing of the past as the climate warms?] (http://www.bbc.com/earth/story/20160127-will-snow-become-a-thing-of-the-past-as-the-climate-warms) - BBC (Cam) - Extreme snow will actually become more likely as the Earth warms, because it requires a lot of atmospheric moisture, which builds up in pockets of warm air. However, total snowfall will decrease.
