@@ -4,6 +4,8 @@
 
 * [Republican hopefuls reap $62m in support from donors with fossil fuel ties](http://www.theguardian.com/us-news/2015/aug/12/republican-candidates-fossil-fuels-donors-super-pacs) The Atlantic (Maria). This article just reviews the level in which the Republican campaigns are financially supported by people with connections to the fossil fuel industries. The candidates doubtful views on global warming are also covered to show the correlation of the financial support and their political views. 
 
+* [This Chart Shows Where All the Candidates Stand on the World's Biggest Issue](http://www.motherjones.com/environment/2015/10/ultimate-climate-candidate-matrix) (Mother Jones) Simon A - This article provides an overview of the 3 Democrats and 15 Republicans in the presidential race when it was published (Oct 2015). It charts their views based on the four categories of "Wants to act", "Believes in science", "Stuck in mud", and "Flat-Earth Society". Then the author provides the rationale behind the ranking of each candidate and groups several of the candidates into smaller categories based on similar positions.
+
 # 2/22
 * [What Makes People Who Really Care About Climate Change Different?](http://www.theatlantic.com/politics/archive/2015/12/the-small-minority-of-americans-who-worry-about-climate-change/418992/) (The Atlantic) Maria - This article broke down demographics in relation to people's beliefs on climate change and its urgency in nation affairs. They did an excellent job with graphics to clearly make their point that for a majority of citizens climate change is not the most important issue, and that as expected partisan lines are where the disconnect runs deeply. 
 
