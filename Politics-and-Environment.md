@@ -1,3 +1,7 @@
+# 3/6
+
+[The Clinton-Backed Honduran Regime is Picking Off Indigenous Leaders](http://www.thenation.com/article/the-clinton-backed-honduran-regime-is-picking-off-indigenous-leaders/) - The Nation (Yuan) - This article remembers Berta Cáceres, a Lenca woman and former co-founder of The National Council of Popular and Indigenous Organizations of Honduras, whose murder is linked to repression by a Honduran state that gained power through a 2009 coup that Hillary supported. Links the human rights of indigenous people (esp. women), land/environment-rights, and the violence of so-called liberal politicians like Hillary.
+
 # 2/29
 
 * [How Do Candidates Stack Up on Four Key Issues?](http://news.nationalgeographic.com/energy/2016/02/how-candidates-stack-up-on-four-key-issues/)- National Geographic (Simon)- The article sums up the views on the environment and climate change held by presidential candidates of both the Democratic and Republican Parties. It also uses polling that evaluates the importance of climate change in the mindset of American voters, concluding that Republicans are largely able to understate the effects of climate change due to its insignificance in the eyes of American voters, particularly those that are older than millennials. 
