@@ -1,6 +1,8 @@
 #3/7
 * [Climate Change Rapidly Warming World's Lakes](https://www.sciencedaily.com/releases/2015/12/151216174555.htm) - Science Daily (Shin) - Global warming is causing the temperatures of the world's lakes to increase at an average of 0.34 Celsius every ten years. At this rate, numerous issues are predicted to arise, such as algal blooms (the rapid growth of algae), which will adversely impact fish in the water by depriving them of oxygen. 
 
+* [Extreme Research Shows How Arctic Ice Is Dwindling](http://ngm.nationalgeographic.com/2016/01/arctic-ice-environment-text) - Researchers from Norway are floating with the ice packs of the Arctic to better understand climate change and how it is slowly disappearing. 
+
 #2/29
 * [2016 already on track to be the hottest year on record] (http://www.japantimes.co.jp/news/2016/02/19/world/science-health-world/2016-already-track-hottest-year-record/#.VtIqYscldsM)-Japan Times (Justin)- Global warming continues to affect the world's climate by increasing average global temperatures every year. Most of the warming is happening in the Arctic, which is melting ice caps and raising global sea levels.
 
