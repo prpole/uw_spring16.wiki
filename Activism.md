@@ -1,3 +1,7 @@
+# 03/07
+
+* [Murdered Honduran activist Berta Cáceres buried as others vow to continue fight](http://www.theguardian.com/world/2016/mar/06/murdered-honduran-activist-berta-caceres-buried-as-others-vows-to-continue-fight) - Simon (The Guardian) Honduran Environmental activist Berta Caceres was assassinated March 3rd. She had worked for years for Indigenous people's rights but had also claimed to face death threats from local police and other groups. The US is looking into her case.  
+
 # 2/22
 
 * [Turkey police fire tear gas at gold mine protesters, 26 hurt](http://www.channelnewsasia.com/news/world/turkey-police-fire-tear/2535576.html) - Addy (Channel NewsAsia) Turkish riot police used tear gas and sticks on 2,000 protestors who wanted to prevent a gold mine from being built on lush ancient forests near the border between Turkey and Georgia. The CEO of Cengiz Holding company, Mehmet Cengiz, is a close ally of the Turkish President Erdogan. 
