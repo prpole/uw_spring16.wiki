@@ -1,3 +1,6 @@
+# 3/7
+
+* [Study by UC Berkeley professors links economic inequality, climate change](http://www.dailycal.org/2015/10/22/study-by-uc-berkeley-professors-links-economic-inequality-climate-change/) -Daily Cal (Ben B) - As an estimate, researchers from the University of California - Berkeley found that climate change will reduce average income in the poorest 40 percent of countries by 75 percent in 2100, while the richest 20 percent of countries may experience slight gains. 
 # 1/25
 
 - [Sustainable development not luxury but necessity: Jairam
