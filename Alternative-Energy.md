@@ -1,3 +1,9 @@
+#3/7
+
+* [India's big move into solar is already paying off]
+(http://money.cnn.com/2016/03/07/technology/india-solar-energy-coal/)by CNN Money (Justin)-India has invested heavily in solar energy in order to provide cheap energy to more than a billion people. It is projected that by 2020 solar energy will be 10% cheaper than domestic coal.
+
+
 # 3/7
 
 * [Study shows US could convert its economy to renewable energy without battery breakthrough Living on Earth](http://www.pri.org/stories/2016-03-06/study-shows-us-could-convert-its-economy-renewable-energy-without-battery) PRI by Adam wernick. (ari) The US economy could have 80% of its energy come from renewables. The articles highlights surveys and other data that promote this claim. The article calls for an increase of wind and solar due to the data locations and mapping of weather forecasts over the years. 
