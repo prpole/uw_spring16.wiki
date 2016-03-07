@@ -1,4 +1,6 @@
 #3/7
+* [The mercury doesn’t lie: We’ve hit a troubling climate change milestone](https://www.bostonglobe.com/opinion/2016/03/04/why-degree-temperature-jump-more-important-than-trump-hands/lCyz5MHZkH8aD0HIDJrcYJ/story.html) - The Boston Globe (Maria) - This was an opinion piece by Bill McKibben, reporting on the first breach of the entire Northern Hemisphere breaching 2 degrees Celsius above the average normal. This is significant since the world governments and scientists have agreed on little more than breaching 2 degrees of temperature rise is incredibly dangerous. 
+
 * [Climate Change Rapidly Warming World's Lakes](https://www.sciencedaily.com/releases/2015/12/151216174555.htm) - Science Daily (Shin) - Global warming is causing the temperatures of the world's lakes to increase at an average of 0.34 Celsius every ten years. At this rate, numerous issues are predicted to arise, such as algal blooms (the rapid growth of algae), which will adversely impact fish in the water by depriving them of oxygen. 
 
 * [Extreme Research Shows How Arctic Ice Is Dwindling](http://ngm.nationalgeographic.com/2016/01/arctic-ice-environment-text) - Researchers from Norway are floating with the ice packs of the Arctic to better understand climate change and how it is slowly disappearing. (Alan)
