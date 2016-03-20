@@ -1,3 +1,7 @@
+# 3/21
+
+* [Letter: We need to tax fossil fuels, promote alternative energy](http://www.buffalonews.com/opinion/letters-to-the-editor/letter-we-need-to-tax-fossil-fuels-promote-alternative-energy-20160313)by Michael Patterson (ari).The author proposed new taxes on fossil fuels, natural gas, and coal. His proposal seamed ridiculous considering our economic dependence on oil. In California and other states, they tax oil but a fraction of what this author is proposing. I think it is ridiculous to tax a commodity that only brings wealth and prosperity to our nation. We have to decide wether this proposal is worth the hassle and we must look for more viable actions like tax incentives.I agree that oil is not the end all goal, but it is the best option for now.
+
 # 3/7
 
 * [Study by UC Berkeley professors links economic inequality, climate change](http://news.berkeley.edu/2015/10/21/study-finds-climate-change-will-reshape-global-economy/) -Daily Cal (Ben B) - As an estimate, researchers from the University of California - Berkeley found that climate change will reduce average income in the poorest 40 percent of countries by 75 percent in 2100, while the richest 20 percent of countries may experience slight gains. Research Paper can be found here: http://www.nature.com/nature/journal/v527/n7577/full/nature15725.html
