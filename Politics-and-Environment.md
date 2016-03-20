@@ -1,5 +1,7 @@
 # 3/6
 
+* [What a Trump win would mean for the environment](http://www.dw.com/en/what-a-trump-win-would-mean-for-the-environment/a-19122827) - Deutsche Welle (Simon A.) - This article discusses the environmental stance of Donald Trump and other Republican Presidential contenders. What I find the most shocking is that Trump claims he would completely disband the Environmental Protection agency and allow states to come to their own conclusions on environmental regulations. Trump is worried that current rules are limiting business and american competitiveness. The article also relates a short history of the EPA (founded by a republican) and its landmark responsibilities.  
+
 [The Clinton-Backed Honduran Regime is Picking Off Indigenous Leaders](http://www.thenation.com/article/the-clinton-backed-honduran-regime-is-picking-off-indigenous-leaders/) - The Nation (Yuan) - This article remembers Berta Cáceres, a Lenca woman and former co-founder of The National Council of Popular and Indigenous Organizations of Honduras, whose murder is linked to repression by a Honduran state that gained power through a 2009 coup that Hillary supported. Links the human rights of indigenous people (esp. women), land/environment-rights, and the violence of so-called liberal politicians like Hillary.
 
 # 2/29
