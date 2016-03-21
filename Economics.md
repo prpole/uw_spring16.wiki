@@ -1,4 +1,6 @@
 # 3/21
+* [CarbonTracker CT2015](http://www.esrl.noaa.gov/gmd/ccgg/carbontracker/) (Ben)
+  Global fossil fuel emissions have increased steadily year upon year (2000-2014), with the exception of 2008 and 2009 when emissions held nearly constant following the global economic recession.
 
 * [Letter: We need to tax fossil fuels, promote alternative energy](http://www.buffalonews.com/opinion/letters-to-the-editor/letter-we-need-to-tax-fossil-fuels-promote-alternative-energy-20160313)by Michael Patterson (ari).The author proposed new taxes on fossil fuels, natural gas, and coal. His proposal seamed ridiculous considering our economic dependence on oil. In California and other states, they tax oil but a fraction of what this author is proposing. I think it is ridiculous to tax a commodity that only brings wealth and prosperity to our nation. We have to decide wether this proposal is worth the hassle and we must look for more viable actions like tax incentives.I agree that oil is not the end all goal, but it is the best option for now.
 
