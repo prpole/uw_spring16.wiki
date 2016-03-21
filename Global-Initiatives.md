@@ -1,0 +1,2 @@
+# 3/21/16 
+[How the World Has Changed Since the Paris Agreement on Global Warming](http://www.scientificamerican.com/article/how-the-world-has-changed-since-the-paris-agreement-on-global-warming/) - Scientific American (Shin) - This article summarizes on the commitments to combat climate change made by numerous countries in the Paris Agreement. 
