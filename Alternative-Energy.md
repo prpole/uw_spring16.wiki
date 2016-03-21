@@ -1,3 +1,7 @@
+#3/21
+
+* [Wind Farm May Be Built Off of Long Island](http://www.nytimes.com/2016/03/17/science/wind-farm-may-be-built-off-long-island.html?ribbon-ad-idx=5&rref=business/energy-environment&module=Ribbon&version=origin&region=Header&action=click&contentCollection=Energy%20%26%20Environment&pgtype=article) New York Times (Maria) -An area in the windy waters off Long Island has been designated as a possible site for a wind farm, the federal government announced on Wednesday. This site, about 127 square miles, was chosen after the New York Power Authority, a state agency, submitted a proposal to the ocean energy bureau to build wind turbines there in 2011. According to the ocean energy bureau, five private companies, Fishermen’s Energy, Energy Management, Deepwater Wind, EDF Renewable Energy and Sea Breeze Energy, have expressed interest in developing the site. 
+
 #3/7
 
 * [India's big move into solar is already paying off]
