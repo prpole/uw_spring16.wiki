@@ -1,3 +1,7 @@
+# 3/28
+
+[#LandRightsNow: Protect indigenous peoples and forests](http://www.rappler.com/views/imho/126662-land-rights-now-protect-indigenous-peoples-forests) - Rappler (Yuan) - The author discusses the way indigenous people, especially women, are often at the center of environmental development/violence. They mention massive dam-building projects all across Asia that are at the root of forced displacement.
+
 # 3/21
 
 [Changing Lives - Tony's Story/Harlem Grown](https://www.youtube.com/watch?v=f8p-7gUEu9Y) - Youtube (Yuan) - Tony from Harlem Grown, a local organization that partners with NYC public schools (especially in communities of color) and guides children as they grow their own food gardens. The intersection between environmental justice, youth and children leadership, and healthy food/sustainability in communities of color!
