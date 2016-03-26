@@ -1,3 +1,7 @@
+# 3/28
+
+* [Climate change may be a burning issue – but election campaign tells another story](http://www.theguardian.com/us-news/2016/mar/26/climate-change-may-be-a-burning-issue-but-election-campaign-tells-another-story) - The Guardian - The article discusses how the issue of climate change is being ignored by presidential candidates and the media in the US presidential elections. Climate change is one of the most pressing issues affecting the country, if not the planet, yet its perceived lack of urgency does not make it a hot topic in the elections.
+
 # 3/6
 
 * [What a Trump win would mean for the environment](http://www.dw.com/en/what-a-trump-win-would-mean-for-the-environment/a-19122827) - Deutsche Welle (Simon A.) - This article discusses the environmental stance of Donald Trump and other Republican Presidential contenders. What I find the most shocking is that Trump claims he would completely disband the Environmental Protection agency and allow states to come to their own conclusions on environmental regulations. Trump is worried that current rules are limiting business and american competitiveness. The article also relates a short history of the EPA (founded by a republican) and its landmark responsibilities.  
