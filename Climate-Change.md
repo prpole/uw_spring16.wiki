@@ -1,3 +1,6 @@
+#3/28
+* [Lost Whaling Ships Discovered in Arctic Thanks to Global Warming](http://news.nationalgeographic.com/2016/01/160108-whaling-shipwrecks-alaska-1871-global-warming/)- Global warming and the recession of the ice and lessening of cold climates in the winter of Alaska has allowed for researchers to explore sunken whaling vessels longer, which has led to the discovery of more sunken ships that were lost. Ironic how both global warming and wildlife conservation go hand and hand with this article.(Alan)
+
 #3/7
 * [The mercury doesn’t lie: We’ve hit a troubling climate change milestone](https://www.bostonglobe.com/opinion/2016/03/04/why-degree-temperature-jump-more-important-than-trump-hands/lCyz5MHZkH8aD0HIDJrcYJ/story.html) - The Boston Globe (Maria) - This was an opinion piece by Bill McKibben, reporting on the first breach of the entire Northern Hemisphere breaching 2 degrees Celsius above the average normal. This is significant since the world governments and scientists have agreed on little more than breaching 2 degrees of temperature rise is incredibly dangerous. 
 
