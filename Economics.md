@@ -1,3 +1,7 @@
+# 3/29
+* [HOW THE WORLD’S BIGGEST POLLUTERS ARE TWO TRADE DEALS AWAY FROM STEAMROLLING CLIMATE PROTECTIONS](http://www.thelastamericanvagabond.com/business/worlds-biggest-polluters-two-trade-deals-away-steamrolling-climate-protections/) (Ben) The linked report summarizes that the TTIP and TPP would more than double the number of fossil fuel corporations with the power to challenge U.S policies in unaccountable ISDS tribunals, bestowing them to “100 foreign fossil fuel corporations that own more than 1,000 U.S. subsidiaries—more than the total number of fossil fuel firms that have such rights under all 56 existing U.S trade and investment pacts combined". The TTIP and TPP are huge road blocks in the fight for climate process.
+
+
 # 3/21
 * [CarbonTracker CT2015](http://www.esrl.noaa.gov/gmd/ccgg/carbontracker/) (Ben)
   Global fossil fuel emissions have increased steadily year upon year (2000-2014), with the exception of 2008 and 2009 when emissions held nearly constant following the global economic recession.
