@@ -2,6 +2,8 @@
 
 [China's Deforestation Solution Costs Other Nations](https://www.sciencedaily.com/videos/fcd23a53acde0a59de62fdf454d0de2a.htm) - Science Daily (Shin) - China's forest conservation program that was implemented in 1998 has helped ease excessive deforestation issues in China. However, due to their growing demand for lumber, China increasingly imports lumber from neighboring countries such as Russia. By doing so, deforestation has been indirectly become a problem in those countries from which China imports from. 
 
+[The Woman With a Controversial Plan to Save Corals] (http://www.bbc.com/earth/story/20160322-the-women-with-a-controversial-plan-to-save-corals) - BBC (Cam) - Marine biologist Ruth Gates has developed the idea of selectively breeding coral reefs to speed up their evolution. Across the globe, coral reefs are rapidly disappearing due to global waring and increase CO2 emissions. Selective breeding would make coral more resistant to these effects. 
+
 ## **2/29**
 
 [Iceland Will Stop Hunting Fin Whales...for Now](http://news.nationalgeographic.com/2016/02/160225-Iceland-commercial-whaling-fin-whale/) Iceland, who typically provides whale meat for Japan, will not hunt whales this year because of Japan's regulatory standards for the meat that are difficult to meet.
