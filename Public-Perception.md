@@ -1,0 +1,3 @@
+# 3/28
+
+* [In U.S., 73% Now Prioritize Alternative Energy Over Oil, Gas](http://www.gallup.com/poll/190268/prioritize-alternative-energy-oil-gas.aspx?g_source=Politics&g_medium=newsfeed&g_campaign=tiles)By Za Autor (ari). This article highlights that people are in favor of alternative energy. The stats implicate that both sides of the aisle (Dems and Rep), both view alternative energy as a solution to the energy crisis. They used SRS for the sampling and tried to get away from Bias, but they had biases already in the sample like having both landline and cellular at a disproportionate values.
