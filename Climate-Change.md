@@ -1,4 +1,7 @@
 #3/28
+* [More than global warming afflicts endangered Shishmaref] (http://www.adn.com/article/20160327/more-global-warming-afflicts-endangered-shishmaref) - Elizabeth Marino wrote a book entitled "Fierce Climate Sacred Ground" and this article examines its key points. Her most interesting point is that although we can all acknowledge the adversity of climate change; climate change is only part of the problem. The government holds the rest of the blame for coercing the people of Shishmaref to abandon their nomadic ways and thus removing local adaptation strategies. (Zoe)
+
+#3/28
 * [Lost Whaling Ships Discovered in Arctic Thanks to Global Warming](http://news.nationalgeographic.com/2016/01/160108-whaling-shipwrecks-alaska-1871-global-warming/)- Global warming and the recession of the ice and lessening of cold climates in the winter of Alaska has allowed for researchers to explore sunken whaling vessels longer, which has led to the discovery of more sunken ships that were lost. Ironic how both global warming and wildlife conservation go hand and hand with this article.(Alan)
 
 #3/7
