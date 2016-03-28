@@ -3,6 +3,8 @@
 
 * [Major milestones reached on Renewable Energy Investments, UN Reports](http://www.un.org/apps/news/story.asp?NewsID=53550#.VvhcN_nR81I) UN News Centre (Simon A) This article is about the political shift that is now taking place around renewable energy. In 2015 almost twice as much money was invested in renewables as in gas and coal. This is important because it reflects the fact that we are transferring to low carbon energy sources.   
 
+* [Electric cars gaining ground in Iowa] (http://www.thegazette.com/subject/news/business/electric-cars-gaining-ground-in-iowa-20160327) The Gazette (Aileen) This article explains the increase in number of charging stations for electric cars as the number of electric cars being sold increases as well.  
+
 #3/21
 
 * [Wind Farm May Be Built Off of Long Island](http://www.nytimes.com/2016/03/17/science/wind-farm-may-be-built-off-long-island.html?ribbon-ad-idx=5&rref=business/energy-environment&module=Ribbon&version=origin&region=Header&action=click&contentCollection=Energy%20%26%20Environment&pgtype=article) New York Times (Maria) -An area in the windy waters off Long Island has been designated as a possible site for a wind farm, the federal government announced on Wednesday. This site, about 127 square miles, was chosen after the New York Power Authority, a state agency, submitted a proposal to the ocean energy bureau to build wind turbines there in 2011. According to the ocean energy bureau, five private companies, Fishermen’s Energy, Energy Management, Deepwater Wind, EDF Renewable Energy and Sea Breeze Energy, have expressed interest in developing the site. 
