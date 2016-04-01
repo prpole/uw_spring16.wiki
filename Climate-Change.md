@@ -1,3 +1,6 @@
+#4/4
+* ['Drastic' Antarctic melt could double global sea-level rise](http://www.bbc.com/news/science-environment-35926694)-BBC News (Simon)- A paper published in the journal, Nature, claims that global sea levels could rise by twice as much as the current best estimate, based on a new model predicting the melting of polar ice caps in Antarctica. However,the scientists behind the paper believe that the process can still be significantly halted by a rapid cut in global carbon emissions.
+
 #3/28
 * [More than global warming afflicts endangered Shishmaref] (http://www.adn.com/article/20160327/more-global-warming-afflicts-endangered-shishmaref) - Elizabeth Marino wrote a book entitled "Fierce Climate Sacred Ground" and this article examines its key points. Her most interesting point is that although we can all acknowledge the adversity of climate change; climate change is only part of the problem. The government holds the rest of the blame for coercing the people of Shishmaref to abandon their nomadic ways and thus removing local adaptation strategies. (Zoe)
 
