@@ -1,3 +1,7 @@
+# 4/4
+
+[Lumad youth to lead environment protection in Northern Mindanao](http://www.rappler.com/move-ph/issues/mindanao/111101-leadership-camp-lumad-millenials-ridge-reef-mindanao) - Rappler (Yuan) - Discusses a camp for Lumad (a term used to refer to indigenous peoples from parts of the Southern Philippines) who are learning about the interconnectedness of the ecosystems around them in order to lead the way they're interacted with.
+
 # 3/28
 
 [#LandRightsNow: Protect indigenous peoples and forests](http://www.rappler.com/views/imho/126662-land-rights-now-protect-indigenous-peoples-forests) - Rappler (Yuan) - The author discusses the way indigenous people, especially women, are often at the center of environmental development/violence. They mention massive dam-building projects all across Asia that are at the root of forced displacement.
