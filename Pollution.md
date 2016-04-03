@@ -1,3 +1,7 @@
+# 4/4
+
+* [Fracking Data](http://www.datasee.org/frackingdata/) - Data See (Ben) - This webpage represents a graphic of fracking wells in Oklahoma and the surge in earthquakes in the region.  
+
 # 2/22
 
 * [Pollution in India higher than China: Greenpeace] (http://economictimes.indiatimes.com/news/politics-and-nation/pollution-in-india-higher-than-china-greenpeace/articleshow/51092661.cms) - The Economic Times (Justin) - The massive economic development in India has detrimental health consequences for for millions of people in India.
