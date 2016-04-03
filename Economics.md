@@ -1,3 +1,6 @@
+# 4/4
+* [Why I reserved a Tesla Model 3](http://www.treehugger.com/cars/why-i-reserved-tesla-model-3.html)by Jason Martinho (Ari). He goes through the many reasons why this new car is so special and its implications on the environment. The new tesla provides for a mass audience unlike its other models. It is innovative and makes driving electric cool and beneficial. Tesla has made a positive impact, which will only promote our sustainable future.
+
 # 3/29
 * [HOW THE WORLD’S BIGGEST POLLUTERS ARE TWO TRADE DEALS AWAY FROM STEAMROLLING CLIMATE PROTECTIONS](http://www.thelastamericanvagabond.com/business/worlds-biggest-polluters-two-trade-deals-away-steamrolling-climate-protections/) (Ben) The linked report summarizes that the TTIP and TPP would more than double the number of fossil fuel corporations with the power to challenge U.S policies in unaccountable ISDS tribunals, bestowing them to “100 foreign fossil fuel corporations that own more than 1,000 U.S. subsidiaries—more than the total number of fossil fuel firms that have such rights under all 56 existing U.S trade and investment pacts combined". The TTIP and TPP are huge road blocks in the fight for climate process.
 
