@@ -1,3 +1,6 @@
+#4/4
+* [A push towards solar energy](http://13wham.com/news/local/a-push-towards-solar-energy) ABC (Aileen) Solar panels are becoming a more popular source of energy to power homes and businesses across Monroe County.  
+
 #3/28
 * [Gallup Finds Concerns Over Global Warming and Nuclear Energy Solution](http://dotearth.blogs.nytimes.com/2016/03/19/behind-sloshing-views-on-global-warming-a-steady-rise-in-concern/?rref=collection%2Ftimestopic%2FGlobal%20Warming&action=click&contentCollection=science&region=stream&module=stream_unit&version=latest&contentPlacement=2&pgtype=collection) New York Times (Maria) - For the first time since Gallup first asked the question in 1994, a majority of Americans say they oppose nuclear energy. In 2011, Gallup conducted its annual Environment poll a few days before the Fukushima nuclear plant disaster in Japan, and at that time, 57 percent of Americans were in favor of nuclear energy. And although there have not been any major nuclear incidents since Fukushima in 2011, a majority of U.S. adults now oppose nuclear energy. This suggests that energy prices and the perceived abundance of energy sources are the most relevant factors in attitudes toward nuclear power, rather than safety concerns prompted by nuclear incidents.
 
