@@ -1,3 +1,7 @@
+# 4/4/16
+
+[We Know How To Make Farms More Sustainable, But We’re Not Doing It](http://www.nbcnews.com/nightly-news/video/great-barrier-reef-experiencing-worst-mass-coral-bleaching-on-record-655246403983) - Huffington Post (Shin) - Studies show that the lack of funding for agricultural research is greatly hindering the progress of agricultural sustainability, which has numerous positive correlations with environmental protection. 
+
 # 2/22/16
 
 [General Mills Warns Climate Change Will Lead To Global Food Shortages](http://www.huffingtonpost.com/entry/general-mills-warns-climate-change-will-lead-to-global-food-shortages_us_55e45e5ce4b0c818f6186305) - Huffington Post (Shin) - General Mills - one of the largest food suppliers in the country - plans to reduce its greenhouse emissions by 28% over the next decade and is urging other companies to implement similar plans. One of the impacts of climate change that directly affects agriculture is the decrease in the plant-pollinating insect population, which is making it more difficult to grow crops. 
