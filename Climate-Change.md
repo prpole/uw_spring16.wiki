@@ -1,4 +1,7 @@
 #4/4
+* [Even In a Warming World, It Will Still Snow Somewhere](http://www.nytimes.com/2016/04/03/science/even-in-a-warming-world-it-will-still-snow-somewhere.html?smid=fb-nytimes&smtyp=cur&_r=0)-New York Times (Justin)-The article discusses the misconception that weather is the same thing as climate. Even though the climate as a whole is warming, locations will still experience periods of cold weather.  
+
+#4/4
 * ['Drastic' Antarctic melt could double global sea-level rise](http://www.bbc.com/news/science-environment-35926694)-BBC News (Simon)- A paper published in the journal, Nature, claims that global sea levels could rise by twice as much as the current best estimate, based on a new model predicting the melting of polar ice caps in Antarctica. However,the scientists behind the paper believe that the process can still be significantly halted by a rapid cut in global carbon emissions.
 
 #3/28
