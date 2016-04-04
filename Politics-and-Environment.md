@@ -1,3 +1,7 @@
+# 4/4
+
+* [Maldives: Press freedom protest dispersed by police] (http://www.bbc.com/news/world-asia-35954966) - BBC News - Maldives police recently broke up a peaceful protest over freedom of speech using pepper spray, arresting up to sixteen people. They were opposing a new law that criminalizes defamation, the suspension of a local daily newspaper, and the disappearance of a reporter.
+
 # 3/28
 
 * [Climate change may be a burning issue – but election campaign tells another story](http://www.theguardian.com/us-news/2016/mar/26/climate-change-may-be-a-burning-issue-but-election-campaign-tells-another-story) - The Guardian - The article discusses how the issue of climate change is being ignored by presidential candidates and the media in the US presidential elections. Climate change is one of the most pressing issues affecting the country, if not the planet, yet its perceived lack of urgency does not make it a hot topic in the elections.
