@@ -1,7 +1,9 @@
+# 4/11
+[Clouds Won't Save Us from Global Warming](http://www.scientificamerican.com/article/clouds-won-t-save-us-from-global-warming/) - Scientific American (Shin) - The water in clouds reflect some of the sunlight that reaches Earth, and clouds reflects most sunlight when the water in them is in liquid-form - rather than ice/crystal-form. Thus, the hotter the climate is, the more that ice in the clouds will melt, making the reflective properties of clouds greater. However, NASA recently discovered that the reflective properties of clouds is not as significant as initially thought - thus, climate change may be more imminent than previously expected.
+
 #4/4
 * [Even In a Warming World, It Will Still Snow Somewhere](http://www.nytimes.com/2016/04/03/science/even-in-a-warming-world-it-will-still-snow-somewhere.html?smid=fb-nytimes&smtyp=cur&_r=0)-New York Times (Justin)-The article discusses the misconception that weather is the same thing as climate. Even though the climate as a whole is warming, locations will still experience periods of cold weather.  
 
-#4/4
 * ['Drastic' Antarctic melt could double global sea-level rise](http://www.bbc.com/news/science-environment-35926694)-BBC News (Simon)- A paper published in the journal, Nature, claims that global sea levels could rise by twice as much as the current best estimate, based on a new model predicting the melting of polar ice caps in Antarctica. However,the scientists behind the paper believe that the process can still be significantly halted by a rapid cut in global carbon emissions.
 
 #3/28
