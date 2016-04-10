@@ -2,6 +2,8 @@
 
 [CDCJ stages protest during Bollinger's speech at freedom of expression event](http://columbiaspectator.com/news/2016/04/05/cdcj-stages-protest-during-bollingers-speech-freedom-expression-event) - Columbia Spectator (Yuan) - Recounts the recent silent protest by Columbia Divest for Climate Justice at Lee Bollinger's recent freedom of expression event. Discusses the hypocrisy of events like Bollinger's in the wake of murders around the world of environmental activists of color.
 
+[Canadian Seafood Supplier Smuggled Florida Turtles](http://news.nationalgeographic.com/2016/04/160403-wildlife-trafficking-crime-blotter-florida-softshell-turtle/)- Florida turtles are being smuggled into Canada to be later sold in Asia for their prized meat. The smuggler was fined and stopped, but the act of poaching and selling them is still occurring. (Alan)
+ 
 # 4/4
 
 [Lumad youth to lead environment protection in Northern Mindanao](http://www.rappler.com/move-ph/issues/mindanao/111101-leadership-camp-lumad-millenials-ridge-reef-mindanao) - Rappler (Yuan) - Discusses a camp for Lumad (a term used to refer to indigenous peoples from parts of the Southern Philippines) who are learning about the interconnectedness of the ecosystems around them in order to lead the way they're interacted with.
