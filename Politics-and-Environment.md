@@ -1,4 +1,5 @@
 # 4/11
+* [The Public Relations Debate About Global Warming Heats Up](http://www.forbes.com/sites/robertwynne/2014/06/26/the-public-relations-debate-about-global-warming-heats-up/#37ddf4b31c25)- Forbes (Maria) This article went into the public relations of surrounding the issue of global warming and the heavy involvement of conservative groups and media to push the anti-climate change narrative. The article also laid out the incredibly strong evidence for climate change causes by humans.  
 
 * [For The Navajo Nation, Uranium Mining's Deadly Legacy Lingers](http://www.npr.org/sections/health-shots/2016/04/10/473547227/for-the-navajo-nation-uranium-minings-deadly-legacy-lingers?ft=nprml&f=1001,1003,1004,1090)
 - NPR - (Ben) Many Navajo people have died of kidney failure and cancer, conditions linked to uranium contamination that stems from uranium mining in Navajo land to manufacture Atomic weapons. Now these abandoned mines pollute water, soil, and contaminate children.
