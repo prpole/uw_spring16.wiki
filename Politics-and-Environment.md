@@ -1,3 +1,7 @@
+# 4/11
+
+* [For The Navajo Nation, Uranium Mining's Deadly Legacy Lingers](http://www.npr.org/sections/health-shots/2016/04/10/473547227/for-the-navajo-nation-uranium-minings-deadly-legacy-lingers?ft=nprml&f=1001,1003,1004,1090)
+- NPR - (Ben) Many Navajo people have died of kidney failure and cancer, conditions linked to uranium contamination that stems from uranium mining in Navajo land to manufacture Atomic weapons. Now these abandoned mines pollute water, soil, and contaminate children.
 # 4/4
 
 * [Maldives: Press freedom protest dispersed by police] (http://www.bbc.com/news/world-asia-35954966) - BBC News - Maldives police recently broke up a peaceful protest over freedom of speech using pepper spray, arresting up to sixteen people. They were opposing a new law that criminalizes defamation, the suspension of a local daily newspaper, and the disappearance of a reporter.
