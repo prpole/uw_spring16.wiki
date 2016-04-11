@@ -1,7 +1,7 @@
 # 4/11
 * [Iran’s renewable energy market blinks at investors](http://www.tehrantimes.com/news/300491/Iran-s-renewable-energy-market-blinks-at-investors)By Tehran Times (ari). Iran looks to invest into the alternative energy market even thought they export oil. It shows the transferring of ideas, which lead to sustainable development. Outside resources think this change is both lucrative for business, but also beneficial for the people and its economy. Considering that most of this new investment is based on the Iran deal with the US, this alternative energy surge may not be sustainable depending on the talks between the US and Iran in the future.
 
-[Tesla's Electric Cars Aren't as Green as you might Think] (http://www.wired.com/2016/03/teslas-electric-cars-might-not-green-think/) Wired (Aileen). People are thinking that driving the new Tesla is somewhat helping the environment, when in reality it might be just as harmful as regular cars. 
+* [Tesla's Electric Cars Aren't as Green as you might Think] (http://www.wired.com/2016/03/teslas-electric-cars-might-not-green-think/) Wired (Aileen). People are thinking that driving the new Tesla is somewhat helping the environment, when in reality it might be just as harmful as regular cars. 
 
 #4/4
 * [A push towards solar energy](http://13wham.com/news/local/a-push-towards-solar-energy) ABC (Aileen) Solar panels are becoming a more popular source of energy to power homes and businesses across Monroe County.  
