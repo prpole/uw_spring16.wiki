@@ -1,3 +1,6 @@
+# 4/16
+[Bernie Sanders Proposes Fracking Ban and Attacks Hillary Clinton on the Environment](http://www.nytimes.com/politics/first-draft/2016/04/11/bernie-sanders-proposes-fracking-ban-and-attacks-hillary-clinton-on-the-environment/?_r=0) - The New York Times (Yuan) - Discusses Bernie's position on fracking and Hillary's historical support of the method.
+
 # 4/11
 * [The Public Relations Debate About Global Warming Heats Up](http://www.forbes.com/sites/robertwynne/2014/06/26/the-public-relations-debate-about-global-warming-heats-up/#37ddf4b31c25)- Forbes (Maria) This article went into the public relations of surrounding the issue of global warming and the heavy involvement of conservative groups and media to push the anti-climate change narrative. The article also laid out the incredibly strong evidence for climate change causes by humans.  
 
