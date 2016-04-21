@@ -1,3 +1,7 @@
+# 4/24
+
+[Climate Violence and the Criminalization of Hunger](http://www.huffingtonpost.com/eric-holt-gimenez/climate-violence-and-the-_b_9630118.html) - Huffington Post (Yuan) - Discusses the way enforced poverty and climate change cause violence against farming and indigenous communities around the world.
+
 # 4/10
 
 [CDCJ stages protest during Bollinger's speech at freedom of expression event](http://columbiaspectator.com/news/2016/04/05/cdcj-stages-protest-during-bollingers-speech-freedom-expression-event) - Columbia Spectator (Yuan) - Recounts the recent silent protest by Columbia Divest for Climate Justice at Lee Bollinger's recent freedom of expression event. Discusses the hypocrisy of events like Bollinger's in the wake of murders around the world of environmental activists of color.
