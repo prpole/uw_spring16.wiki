@@ -1,3 +1,7 @@
+# 4/31
+
+[Seattle’s new environmental justice agenda was built by the people it affects the most](http://grist.org/justice/seattles-new-environmental-justice-agenda-was-built-by-the-people-it-affects-the-most/?utm_medium=email&utm_source=newsletter&utm_campaign=daily-horizon) - Grist (Yuan) - “There’s a disconnect between how communities of color, lower-income communities, immigrants and refugees are experiencing their environmental issues and how mainstream environmentalists tend to think and talk about environmental issues,” she says. By getting the mainstream groups on board early, they would be less surprised by the type of language and strategies that appear in the final agenda."
+
 # 4/24
 
 [Climate Violence and the Criminalization of Hunger](http://www.huffingtonpost.com/eric-holt-gimenez/climate-violence-and-the-_b_9630118.html) - Huffington Post (Yuan) - Discusses the way enforced poverty and climate change cause violence against farming and indigenous communities around the world.
